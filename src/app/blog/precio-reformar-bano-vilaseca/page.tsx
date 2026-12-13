@@ -130,7 +130,7 @@ export default function PostPrecioBanoPage() {
 
           <h2 className="font-display font-extrabold text-[28px] md:text-[36px] text-dark mt-4">IVA y cómo leer un presupuesto de baño</h2>
           <p className="font-body text-subtitle text-base leading-relaxed">
-            Si el piso es tu vivienda habitual, tiene más de dos años y eres un particular, la reforma puede facturarse con el IVA reducido del 10 %, siempre que los materiales que aporta la empresa no superen el 40 % de la base imponible. En segundas residencias o pisos turísticos se aplica el 21 %. Pregunta siempre si el precio que te dan lleva IVA y cuál.
+            Si eres un particular y usas el piso para ti (vivienda habitual o segunda residencia), la construcción o la última rehabilitación del edificio tiene más de dos años y los materiales que aporta la empresa no superan el 40 % de la base imponible, la reforma puede facturarse con el IVA reducido del 10 %. Si el piso se destina al alquiler, turístico o de larga estancia, lo habitual es el 21 %; en ese caso conviene confirmarlo con tu gestor. Pregunta siempre si el precio que te dan lleva IVA y cuál.
           </p>
           <p className="font-body text-subtitle text-base leading-relaxed">
             Un buen presupuesto de baño detalla, como mínimo: demolición y retirada de escombros, fontanería (qué se cambia y hasta dónde), electricidad e iluminación, impermeabilización, alicatado y solado con metros, sanitarios y grifería con marca o referencia, mampara, mueble y extractor. Si algo aparece como "partida alzada" sin explicación, pide que lo desglosen. Confirma también que incluye la gestión de residuos y la limpieza final.
