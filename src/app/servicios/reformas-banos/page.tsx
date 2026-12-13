@@ -169,7 +169,7 @@ export default function ReformasBanosPage() {
           </p>
           <h3 className="font-display font-bold text-2xl text-dark mt-4">Pensar en quién lo va a usar</h3>
           <p className="font-body text-subtitle text-base leading-relaxed">
-            No es lo mismo un baño para huéspedes que cambian cada semana que el baño de una pareja mayor que vive todo el año en Vila-seca. En el primero manda la facilidad de limpieza y la resistencia; en el segundo, la accesibilidad, la iluminación y el confort térmico. Por eso, en la visita preguntamos primero cómo se va a usar el baño, y después hablamos de acabados.
+            No es lo mismo un baño para huéspedes que cambian cada semana que el baño de una pareja mayor que vive todo el año en Vila-seca. En el primero manda la facilidad de limpieza y la resistencia; en el segundo, la accesibilidad, la iluminación y el confort térmico. Por eso, en la visita preguntamos primero cómo se va a usar el baño, y después hablamos de acabados. Si quieres hacerte una idea antes de la visita, en el blog explicamos <Link href="/blog/precio-reformar-bano-vilaseca" className="text-accent font-semibold underline underline-offset-2">cuánto cuesta reformar un baño en Vila-seca y La Pineda</Link> según el tipo de obra.
           </p>
         </div>
       </section>

@@ -17,6 +17,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "precio-reformar-bano-vilaseca",
+    title: "Cuánto cuesta reformar un baño en Vila-seca y La Pineda",
+    excerpt:
+      "Rangos orientativos para cambiar la bañera por ducha, rehacer un baño completo o cambiar su distribución, y qué partidas encarecen el baño en pisos de costa.",
+    image: "/images/blog/precio-reformar-bano-vilaseca.webp",
+    imageAlt: "Baño reformado con ducha, cuánto cuesta reformar un baño en Vila-seca",
+    date: "13 diciembre 2026",
+    category: "Guía de precios",
+  },
+  {
     slug: "humedad-condensacion-invierno-vilaseca-la-pineda",
     title: "Humedad y condensación en invierno: cómo proteger tu piso en Vila-seca y La Pineda",
     excerpt:
